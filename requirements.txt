@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+scikit-learn
+pydantic
+python-multipart
+jinja2
+aiofiles
